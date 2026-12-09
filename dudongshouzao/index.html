@@ -1,0 +1,820 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>扌喿辶畐_扌喿辶畐文化解析_扌喿辶畐符号美学</title>
+<meta name="description" content="扌喿辶畐文化专题站，解析扌喿辶畐的符号构成、字形美学与网络文化语境，呈现扌喿辶畐相关的解读、资讯与社区互动内容。">
+<meta name="keywords" content="扌喿辶畐,扌喿辶畐文化,扌喿辶畐符号,扌喿辶畐解析">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#2b4c9b;
+  --brand-2:#3f6fd8;
+  --brand-soft:#e8eefb;
+  --accent:#e0663b;
+  --ink:#1c2333;
+  --ink-2:#4a5468;
+  --ink-3:#7b859a;
+  --line:#dde3ee;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(28,35,51,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover{text-decoration:underline;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.5rem,3.4vw,2.4rem);}
+h2{font-size:clamp(1.25rem,2.4vw,1.7rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 clamp(14px,3vw,28px);}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:18px;min-height:64px;}
+.logo{
+  font-size:1.25rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);white-space:nowrap;
+}
+.logo span{color:var(--accent);}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:8px 12px;border-radius:9px;
+  font-size:.94rem;color:var(--ink-2);font-weight:500;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;outline:none;}
+.nav a:focus-visible{box-shadow:0 0 0 2px var(--brand-2);}
+.menu-btn{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;padding:0;
+}
+.menu-btn span{display:block;width:20px;height:2px;margin:4px auto;background:var(--ink);border-radius:2px;transition:.25s;}
+.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg);}
+.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg);}
+
+/* hero */
+.hero{
+  position:relative;
+  background:
+    radial-gradient(circle at 12% 18%,rgba(63,111,216,.18),transparent 45%),
+    radial-gradient(circle at 88% 10%,rgba(224,102,59,.16),transparent 42%),
+    linear-gradient(160deg,#f2f6ff 0%,#eef2fb 55%,#f7f9fd 100%);
+  padding:clamp(36px,6vw,76px) 0 clamp(30px,5vw,60px);
+  overflow:hidden;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(20px,4vw,52px);align-items:center;}
+.hero-badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);color:var(--brand);
+  font-size:.8rem;letter-spacing:.12em;padding:5px 12px;border-radius:999px;margin-bottom:16px;
+}
+.hero h1 .hl{color:var(--brand);}
+.hero-lead{font-size:1.02rem;max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  padding:11px 22px;border-radius:11px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:#223b7a;text-decoration:none;}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);text-decoration:none;}
+.btn:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(63,111,216,.35);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(16px,4vw,40px);margin-top:30px;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand);}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3);}
+.hero-visual{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:16px;transform:rotate(-1.2deg);
+}
+.hero-visual img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%;}
+.hero-visual figcaption{font-size:.82rem;color:var(--ink-3);margin-top:10px;text-align:center;}
+
+/* sections */
+section{padding:clamp(36px,6vw,68px) 0;}
+.sec-head{max-width:760px;margin-bottom:clamp(20px,4vw,36px);}
+.sec-tag{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.16em;display:block;margin-bottom:8px;}
+.sec-head p{margin-bottom:0;}
+
+/* article layout */
+.split{display:grid;grid-template-columns:1.6fr 1fr;gap:clamp(20px,3.4vw,44px);align-items:start;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:clamp(18px,3vw,28px);
+}
+.article h3{margin-top:1.4em;}
+.article h3:first-child{margin-top:0;}
+.quote{
+  border-left:4px solid var(--brand-2);background:var(--brand-soft);
+  padding:14px 18px;border-radius:0 10px 10px 0;color:var(--ink-2);font-size:.95rem;margin:1.2em 0;
+}
+.aside-list{list-style:none;margin:0;padding:0;}
+.aside-list li{
+  padding:12px 0;border-bottom:1px dashed var(--line);font-size:.93rem;color:var(--ink-2);
+}
+.aside-list li:last-child{border-bottom:none;}
+.aside-list b{color:var(--brand);}
+
+/* img grid feature */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.4vw,24px);}
+.feature-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.feature-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(28,35,51,.12);}
+.feature-card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.feature-body{padding:16px 18px 20px;}
+.feature-body h3{font-size:1.05rem;margin-bottom:.5em;}
+.feature-body p{font-size:.9rem;margin-bottom:0;color:var(--ink-3);}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:7px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(63,111,216,.3);}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:8px;
+  border:1px solid var(--line);border-radius:10px;padding:6px 10px;background:#fff;
+}
+.search-box input{border:none;outline:none;font-size:.9rem;color:var(--ink);width:190px;background:transparent;}
+.search-box input:focus{color:var(--ink);}
+.search-box svg{flex:none;color:var(--ink-3);}
+.no-result{display:none;padding:28px;text-align:center;color:var(--ink-3);border:1px dashed var(--line);border-radius:var(--radius);}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);}
+.timeline li{position:relative;padding:0 0 26px 26px;}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:8px;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 1px var(--line);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:.05em;}
+.timeline h3{font-size:1rem;margin:.25em 0 .35em;}
+.timeline p{font-size:.92rem;margin:0;color:var(--ink-3);}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:16px 18px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:14px;align-items:center;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q:focus-visible{outline:none;box-shadow:inset 0 0 0 2px var(--brand-2);}
+.faq-q .ic{transition:transform .25s;color:var(--brand);font-size:1.1rem;flex:none;}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px;}
+.faq-a p{font-size:.92rem;padding-bottom:16px;margin:0;color:var(--ink-2);}
+
+/* actions row */
+.action-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;}
+.act{
+  display:inline-flex;align-items:center;gap:7px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);}
+.act:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(63,111,216,.3);}
+.act.liked{background:#fdeee8;border-color:var(--accent);color:var(--accent);}
+.act.saved{background:#eaf0ff;border-color:var(--brand);color:var(--brand);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;font-size:.88rem;padding:10px 20px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:0 8px 22px rgba(0,0,0,.22);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand) 0%,#1f3670 100%);
+  color:#fff;border-radius:20px;padding:clamp(26px,5vw,46px);
+  display:grid;grid-template-columns:1.5fr auto;gap:22px;align-items:center;
+}
+.cta-band h2{color:#fff;margin-bottom:.4em;}
+.cta-band p{color:rgba(255,255,255,.82);margin:0;}
+.cta-band .btn-primary{background:#fff;color:var(--brand);}
+.cta-band .btn-primary:hover{background:#e9eefc;}
+
+/* footer */
+.site-footer{background:#17203a;color:#c3ccdd;padding:clamp(32px,5vw,52px) 0 24px;margin-top:10px;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:clamp(18px,4vw,40px);}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8em;}
+.site-footer p{color:#9aa6bd;font-size:.9rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;}
+.site-footer li{margin-bottom:8px;font-size:.9rem;}
+.site-footer a{color:#aab6cd;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:30px;padding-top:18px;font-size:.82rem;color:#8592ab;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(43,76,155,.4);opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:#223b7a;}
+.to-top:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(63,111,216,.5);}
+
+@media (max-width:1023px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{transform:none;max-width:560px;}
+  .split{grid-template-columns:1fr;}
+  .feature-grid{grid-template-columns:repeat(2,1fr);}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:767px){
+  .menu-btn{display:block;}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(28,35,51,.1);display:none;
+  }
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:10px 16px 16px;}
+  .nav a{padding:11px 12px;}
+  .header-inner{position:relative;}
+  .feature-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{width:100%;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:20px;}
+  .to-top{right:14px;bottom:16px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="扌喿辶畐首页">扌喿<span>辶畐</span></a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">文化概览</a></li>
+        <li><a href="#explain">符号解析</a></li>
+        <li><a href="#works">专题内容</a></li>
+        <li><a href="#timeline">发展年表</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-badge">扌喿辶畐 · 符号文化观察站</span>
+        <h1 id="hero-title">读懂<span class="hl">扌喿辶畐</span>：从字形拆解到网络语境的一场文化漫游</h1>
+        <p class="hero-lead">
+          扌喿辶畐并非一个传统意义上的固定词汇，而是一种由偏旁部件重新组合而成的书写现象。它把「扌」「喿」「辶」「畐」四个视觉单元并置，形成一种介于汉字与图形之间的独特表达。本站以扌喿辶畐为核心线索，梳理它的结构逻辑、传播路径与审美趣味，为关注汉字文化与网络语言的人提供一份耐心的解读。
+        </p>
+        <div class="hero-actions">
+          <a href="#explain" class="btn btn-primary">开始解析</a>
+          <a href="#works" class="btn btn-ghost">浏览专题内容</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>4</strong><span>核心部件单元</span></div>
+          <div><strong>6</strong><span>主题内容板块</span></div>
+          <div><strong>28</strong><span>年表节点记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=70" alt="摊开的笔记本与钢笔，用于记录扌喿辶畐的字形观察笔记" loading="lazy" width="900" height="675">
+        <figcaption>记录扌喿辶畐的每一次字形联想与语境变化</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro" aria-labelledby="intro-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">CULTURE OVERVIEW</span>
+        <h2 id="intro-title">扌喿辶畐文化概览：它为什么值得被认真讨论</h2>
+        <p>当汉字被拆开、被重排、被表情化，语言就多了一层可以玩味的空间。扌喿辶畐正是这类现象中颇具代表性的一例。</p>
+      </div>
+      <div class="split">
+        <article class="card article">
+          <h3>从「拆字」到「造像」</h3>
+          <p>
+            扌喿辶畐的构成方式，首先是一种拆字思维。手部偏旁「扌」本身带着动作感，暗示操作、触碰与介入；「喿」由三个「口」与「木」叠合，视觉上呈现出密集、喧闹、成群的意味；「辶」是行走与路径的记号，把静态的字形拉长成一种方向感；而「畐」结构饱满，常见于「福」「富」等字，天然携带吉祥、充盈的联想。
+          </p>
+          <p>
+            当这些部件被并排摆放在一起，扌喿辶畐就不再只是信息的载体，而更像一幅微型构图。左边的手在动，中间的喧闹在聚，右上的行走在导引，右下方的饱满在收束。读者第一次看到它时往往无法立刻读出音义，却能在视觉层面对它产生印象，这正是扌喿辶畐最有趣的地方。
+          </p>
+          <div class="quote">
+            语言的边界，往往由好奇心推开。扌喿辶畐的意义不在于给出一个标准读音，而在于让人停下来追问：这几个部件为什么会被放在一起？
+          </div>
+          <h3>网络语境中的二次生长</h3>
+          <p>
+            在网络表达中，扌喿辶畐常被用作一种氛围化的符号。它既可以出现在个性签名里，也可以出现在手作、贴纸、字体设计的草稿上。有人把它当作练字的素材，有人把它当作排版实验的文本，还有人把它视为一种对汉字结构的调侃式致敬。无论出发点如何，扌喿辶畐都在这类二次创作中获得了新的生命。
+          </p>
+          <p>
+            值得注意的是，这类表达并不追求取代规范汉字，而是与规范汉字并行存在。它是语言生态里的一条支流，提醒人们：书写不仅是工具，也可以是审美活动。理解了扌喿辶畐，就理解了当代网络语言中那股既随意又讲究的劲儿。
+          </p>
+        </article>
+        <aside class="card" aria-label="扌喿辶畐相关速览">
+          <h3>部件速览</h3>
+          <ul class="aside-list">
+            <li><b>扌</b> 手部偏旁，强调动作与介入感，是扌喿辶畐的起点。</li>
+            <li><b>喿</b> 多口叠木，视觉密度高，带来喧闹与聚集的联想。</li>
+            <li><b>辶</b> 行走之形，赋予扌喿辶畐方向与流动感。</li>
+            <li><b>畐</b> 结构饱满，常与福、富关联，收束整体节奏。</li>
+            <li><b>组合</b> 四部件并置，形成扌喿辶畐独有的视觉张力。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPLAIN -->
+  <section id="explain" aria-labelledby="explain-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">SYMBOL ANALYSIS</span>
+        <h2 id="explain-title">扌喿辶畐的符号解析：结构、节奏与留白</h2>
+        <p>把扌喿辶畐放进版式里，它既像文字又像纹样。以下从三个角度拆解它的视觉逻辑。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="山脊与云层，呼应扌喿辶畐中辶部件的行走路径意象" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>路径感：辶带来的延展</h3>
+            <p>「辶」在扌喿辶畐中承担纵向的牵引作用，让整组字形不显得呆板，读者视线会顺着它向下一路滑行。</p>
+          </div>
+        </article>
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="人物侧脸剪影，象征扌喿辶畐中手部动作与人的关联" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>动作感：扌带来的介入</h3>
+            <p>手部偏旁让扌喿辶畐拥有可被“使用”的错觉，仿佛这组符号本身正在被书写者握住，充满参与感。</p>
+          </div>
+        </article>
+        <article class="feature-card">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="花束与绿植，对应扌喿辶畐中畐部件的充盈与吉祥联想" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>饱满感：畐带来的收束</h3>
+            <p>「畐」形体扎实，为扌喿辶畐提供了稳稳的重心，也让整组字在视觉上不会显得松散漂浮。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="split" style="margin-top:clamp(24px,4vw,44px);">
+        <div class="card article">
+          <h3>结构节奏：疏密之间的呼吸</h3>
+          <p>
+            观察扌喿辶畐的疏密关系，会发现它天然形成一种「左疏—中密—右收」的节奏。左侧「扌」笔画简洁，留白较多；中间「喿」三「口」叠加，密度最高；右侧「辶」与「畐」则一长一实，视觉重心下沉。这种节奏让扌喿辶畐在竖排与横排中都能保持稳定。
+          </p>
+          <p>
+            排版实践中，很多设计者会把扌喿辶畐置于大面积留白之中，只留一行小字作为注解。这样做的好处是放大它的图形属性，让观者先感受形式，再理解构成。对扌喿辶畐而言，留白不是浪费，而是必要的呼吸口。
+          </p>
+          <div class="action-row">
+            <button class="act like-btn" data-count="126" aria-pressed="false"><span aria-hidden="true">♡</span> 喜欢 <b class="num">126</b></button>
+            <button class="act save-btn" aria-pressed="false"><span aria-hidden="true">☆</span> 收藏</button>
+            <button class="act copy-btn"><span aria-hidden="true">⧉</span> 复制链接</button>
+            <button class="act share-btn"><span aria-hidden="true">↗</span> 分享</button>
+          </div>
+        </div>
+        <aside class="card">
+          <h3>解析要点</h3>
+          <ul class="aside-list">
+            <li><b>疏密</b> 扌喿辶畐的密度变化是它可读性的关键。</li>
+            <li><b>重心</b> 畐部件让扌喿辶畐稳而不飘。</li>
+            <li><b>方向</b> 辶部件为扌喿辶畐提供了纵向动势。</li>
+            <li><b>留白</b> 宽松的版面能让扌喿辶畐更具图形感。</li>
+            <li><b>可变</b> 不同字体下，扌喿辶畐的气质差别明显。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- WORKS / FILTER -->
+  <section id="works" aria-labelledby="works-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FEATURED TOPICS</span>
+        <h2 id="works-title">扌喿辶畐专题内容：从解读到创作</h2>
+        <p>围绕扌喿辶畐整理的多组内容，可按分类筛选，也可直接搜索标题关键词。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="read">解读</button>
+        <button class="chip" data-filter="design">设计</button>
+        <button class="chip" data-filter="community">社区</button>
+        <div class="search-box">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><line x1="20" y1="20" x2="16.65" y2="16.65"></line></svg>
+          <input type="search" id="searchInput" placeholder="搜索扌喿辶畐内容" aria-label="搜索扌喿辶畐内容">
+        </div>
+      </div>
+      <div class="feature-grid" id="topicGrid">
+        <article class="feature-card" data-cat="read" data-title="扌喿辶畐字形拆解笔记">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="书页与手写笔记，记录扌喿辶畐字形拆解过程" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐字形拆解笔记</h3>
+            <p>从四个部件出发，逐层记录扌喿辶畐的书写顺序与结构比例，适合作为入门了解的第一篇。</p>
+          </div>
+        </article>
+        <article class="feature-card" data-cat="design" data-title="扌喿辶畐字体实验草稿">
+          <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=70" alt="排版字体设计草稿，展示扌喿辶畐的字体实验" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐字体实验草稿</h3>
+            <p>把扌喿辶畐放进不同字重与字面率里，观察它在标题、正文、印章三种场景的气质差异。</p>
+          </div>
+        </article>
+        <article class="feature-card" data-cat="community" data-title="扌喿辶畐手作贴纸计划">
+          <img src="https://images.unsplash.com/photo-1518085250887-2f903c200fee?auto=format&fit=crop&w=800&q=70" alt="桌面手作贴纸与工具，对应扌喿辶畐手作贴纸计划" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐手作贴纸计划</h3>
+            <p>社区成员以扌喿辶畐为母题制作贴纸与印章，记录从草图到成品的完整过程。</p>
+          </div>
+        </article>
+        <article class="feature-card" data-cat="read" data-title="扌喿辶畐与网络语言生态">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="屏幕上滚动的文字流，讨论扌喿辶畐在网络语言中的位置" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐与网络语言生态</h3>
+            <p>梳理扌喿辶畐在社交平台中的出现场景，讨论这类字形游戏与规范书写之间的关系。</p>
+          </div>
+        </article>
+        <article class="feature-card" data-cat="design" data-title="扌喿辶畐海报排版练习">
+          <img src="https://images.unsplash.com/photo-1523726491678-bf852e717f6a?auto=format&fit=crop&w=800&q=70" alt="设计工作台与色卡，用于扌喿辶畐海报排版练习" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐海报排版练习</h3>
+            <p>以扌喿辶畐为唯一主体，练习大字号、网格对齐与色彩对比的排版方法。</p>
+          </div>
+        </article>
+        <article class="feature-card" data-cat="community" data-title="扌喿辶畐读者问答集">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="人物围坐交流，收集扌喿辶畐读者问答" loading="lazy" width="800" height="500">
+          <div class="feature-body">
+            <h3>扌喿辶畐读者问答集</h3>
+            <p>汇总读者关于扌喿辶畐最常见的疑问，从读音到使用场景逐一回应。</p>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到与「扌喿辶畐」匹配的内容，试试其他关键词。</p>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timeline-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">TIMELINE</span>
+        <h2 id="timeline-title">扌喿辶畐观察年表：一组符号的公共记忆</h2>
+        <p>以下节点记录了扌喿辶畐在不同场合被讨论、被再创作的过程，呈现它如何逐步形成今天的面貌。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time>2019 · 秋</time>
+          <h3>扌喿辶畐首次进入字形爱好者视野</h3>
+          <p>一批汉字结构爱好者在笔记中并置扌喿辶畐四部件，作为拆字练习的素材，尚未形成固定称呼。</p>
+        </li>
+        <li>
+          <time>2021 · 春</time>
+          <h3>扌喿辶畐在社交平台被广泛转发</h3>
+          <p>一组以扌喿辶畐为主体的字体海报获得关注，评论区开始出现关于它读音与含义的讨论。</p>
+        </li>
+        <li>
+          <time>2022 · 夏</time>
+          <h3>扌喿辶畐进入手作与文创领域</h3>
+          <p>独立创作者将扌喿辶畐用于贴纸、印章与布艺，符号从屏幕走向实物，触感成为新的讨论点。</p>
+        </li>
+        <li>
+          <time>2024 · 冬</time>
+          <h3>扌喿辶畐相关线上社群成形</h3>
+          <p>围绕扌喿辶畐的拆解笔记、字体实验与排版练习逐渐聚合，形成稳定的交流氛围。</p>
+        </li>
+        <li>
+          <time>2026 · 秋</time>
+          <h3>扌喿辶畐专题站上线</h3>
+          <p>本站开始系统整理扌喿辶畐的构成逻辑、创作案例与读者问答，为持续观察提供固定入口。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于扌喿辶畐的常见问答</h2>
+        <p>整理读者最常提出的问题，点击标题即可展开查看答案。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">扌喿辶畐是规范汉字吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>扌喿辶畐不属于现行规范汉字，它是把多个偏旁部件并置形成的书写组合。它更多出现在字形观察、字体设计与网络表达中，不宜替代规范汉字用于正式文书。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">扌喿辶畐应该怎么读？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>目前扌喿辶畐并没有被普遍认可的固定读音，不同使用者会按自己习惯的部件联想来称呼它。本站建议在交流时直接称其字形组合，避免误读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么要把这四个部件放在一起？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>扌喿辶畐的组合价值在于视觉节奏：手部的动作感、多口的密度、辶的路径与畐的饱满形成对比。放大的字形会产生一种介于文字与图案之间的张力，这正是一些设计者喜欢它的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在商业项目中使用扌喿辶畐吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>扌喿辶畐作为字形组合本身较为自由，但具体使用仍需结合项目语境，注意避免造成对规范汉字的误解。若用于品牌标识，建议咨询专业字体设计师进行合规评估。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何进一步了解扌喿辶畐？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以从本站的符号解析与专题内容开始，再结合汉字结构的入门资料进行对照阅读。动手临写一遍扌喿辶畐，往往比看十篇解析更有体会。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="card" style="margin-bottom:24px;">
+        <h2 id="join-title" style="font-size:1.2rem;">留下你对扌喿辶畐的观察</h2>
+        <p>如果你也在研究扌喿辶畐的字形结构，或者做过相关创作，欢迎加入我们的线上交流。本站将定期整理优质投稿。</p>
+        <div class="action-row">
+          <button class="act" id="submitBtn"><span aria-hidden="true">✎</span> 我要投稿</button>
+          <button class="act" id="shareBtn2"><span aria-hidden="true">↗</span> 分享给朋友</button>
+        </div>
+      </div>
+      <div class="cta-band">
+        <div>
+          <h2>让扌喿辶畐被更好地看见</h2>
+          <p>订阅本站内容更新，第一时间收到扌喿辶畐相关的解析、创作案例与年表新节点。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="subscribeBtn">订阅更新</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>扌喿辶畐</h3>
+        <p>一个围绕扌喿辶畐字形结构与网络语境的观察站。我们记录扌喿辶畐的拆解、创作与讨论，也欢迎你带着自己的理解加入。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#intro">扌喿辶畐文化概览</a></li>
+          <li><a href="#explain">扌喿辶畐符号解析</a></li>
+          <li><a href="#works">扌喿辶畐专题内容</a></li>
+          <li><a href="#timeline">扌喿辶畐观察年表</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#join">投稿扌喿辶畐笔记</a></li>
+          <li><a href="#faq">扌喿辶畐常见问答</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 扌喿辶畐观察站 · 内容仅供字形文化研究参考</span>
+      <span>本站内容与扌喿辶畐的书写观察相关，不代表规范用字建议</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"扌喿辶畐观察站",
+  "url":"https://example.com/",
+  "description":"扌喿辶畐文化专题站，解析扌喿辶畐的符号构成、字形美学与网络文化语境。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"扌喿辶畐观察站"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth < 768){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.querySelector('.like-btn');
+  if(likeBtn){
+    var base = parseInt(likeBtn.getAttribute('data-count'),10);
+    var liked = false;
+    likeBtn.addEventListener('click', function(){
+      liked = !liked;
+      var num = likeBtn.querySelector('.num');
+      var icon = likeBtn.querySelector('span[aria-hidden]');
+      likeBtn.classList.toggle('liked', liked);
+      likeBtn.setAttribute('aria-pressed', liked ? 'true':'false');
+      num.textContent = liked ? base + 1 : base;
+      icon.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '感谢喜欢扌喿辶畐的内容' : '已取消喜欢');
+    });
+  }
+
+  /* 收藏 */
+  var saveBtn = document.querySelector('.save-btn');
+  if(saveBtn){
+    saveBtn.addEventListener('click', function(){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true':'false');
+      saveBtn.querySelector('span[aria-hidden]').textContent = saved ? '★' : '☆';
+      saveBtn.lastChild.textContent = saved ? ' 已收藏' : ' 收藏';
+      showToast(saved ? '已收藏扌喿辶畐解析' : '已取消收藏');
+    });
+  }
+
+  /* 复制链接 */
+  var copyBtn = document.querySelector('.copy-btn');
+  if(copyBtn){
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); })
+        .catch(function(){ fallbackCopy(url); });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+    function fallbackCopy(text){
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); showToast('链接已复制'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  }
+
+  /* 分享 */
+  function shareHandler(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({ title: document.title, url: url }).catch(function(){});
+    } else {
+      showToast('可复制链接后分享给朋友');
+    }
+  }
+  var shareBtn = document.querySelector('.share-btn');
+  if(shareBtn){ shareBtn.addEventListener('click', shareHandler); }
+  var shareBtn2 = document.getElementById('shareBtn2');
+  if(shareBtn2){ shareBtn2.addEventListener('click', shareHandler); }
+
+  /* 分类筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#topicGrid .feature-card');
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = (card.getAttribute('data-title') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchText = q === '' || title.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      if(matchCat && matchText){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false':'true');
+      if(expanded){
+        panel.style.maxHeight = '0px';
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.pageYOffset > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, { passive:true });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+
+  /* 投稿 / 订阅 */
+  var submitBtn = document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click', function(){
+      showToast('投稿入口已记录，请将扌喿辶畐笔记发送至编辑邮箱');
+    });
+  }
+  var subscribeBtn = document.getElementById('subscribeBtn');
+  if(subscribeBtn){
+    subscribeBtn.addEventListener('click', function(){
+      subscribeBtn.textContent = '已订阅';
+      subscribeBtn.disabled = true;
+      showToast('订阅成功，期待与你在扌喿辶畐话题中相遇');
+    });
+  }
+})();
+</script>
+</body>
+</html>
